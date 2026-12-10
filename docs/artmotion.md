@@ -1,0 +1,3 @@
+# ArtMotion Engine
+
+Eight selectable movement styles in Studio. Linear: constant interpolation. Circular: pan/jib arc. Radial: smooth approach or retreat on a subject-aligned rail (same easing as flowing). Flowing: quintic easing. Rhythmic: oscillatory progression. Progressive: quadratic acceleration. Zigzag: alternating pan and tilt. Random: seeded smooth bounded offsets. All preserve endpoints and clamp simulation ranges. Clamping and abrupt direction changes can introduce discontinuities in derivatives; none of these are hardware-ready trajectories. Export includes movement, seed, start, end and duration. The Python reference planner remains quintic-only. Camera-lens preview and physical execution are future work.

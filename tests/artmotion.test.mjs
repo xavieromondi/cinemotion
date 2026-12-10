@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {poseAt,movements,limits} from '../frontend/artmotion.mjs';
+for(const movement of Object.keys(movements))test(movement,()=>{const c={movement,start:[0,-90,-45,-20],end:[90,90,45,70],duration:20,seed:42};assert.deepEqual(poseAt(c,0),c.start);assert.deepEqual(poseAt(c,1),c.end);for(let i=0;i<=100;i++){const p=poseAt(c,i/100);assert.ok(p.every((v,j)=>Number.isFinite(v)&&v>=limits[j][0]&&v<=limits[j][1]));assert.deepEqual(p,poseAt(c,i/100));}});
+test('reject invalid',()=>assert.throws(()=>poseAt({movement:'unknown'},0.5)));

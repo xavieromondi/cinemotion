@@ -4,6 +4,22 @@
 
 CineMotion is a modular cinematic motion-control project for hobbyists, independent filmmakers, makers and robotics enthusiasts everywhere. Its goal is to make programmable camera movement accessible without expensive commercial cinema robots.
 
+## Mission and vision
+
+**Mission:** Democratizing cinematic robotics.
+
+**Vision:** Making programmable cinematography accessible to anyone with a camera, a computer and curiosity.
+
+**Audience:** Independent filmmakers, hobbyists, robotics enthusiasts, engineering and cinematography students, and makers.
+
+## ArtMotion Engine — from artistic intention to motion
+
+Choose Linear, Circular, Radial, Flowing, Rhythmic, Progressive, Zigzag or Random in Studio. ArtMotion generates bounded four-axis preview trajectories, displays axis curves and exports the selected movement and repeatable random seed.
+
+Artistic intention → Studio → ArtMotion Engine → Sim → future Core + Hardware.
+
+The movement styles are artistic approximations within the rig's degrees of freedom. Circular is a coordinated arc, not a full orbit; radial requires rail alignment with the subject. No physical execution or collision validation is implemented. See [ArtMotion](docs/artmotion.md).
+
 ## What can you do with CineMotion today?
 
 - Experiment with four camera axes: slide, pan, tilt and jib.
@@ -57,7 +73,7 @@ python3 -m unittest discover -s tests -v
 
 ## Where the project is going
 
-The long-term vision is a low-cost modular slider, pan/tilt head and separately engineered jib, controlled by ESP32 firmware and a host computer such as a Raspberry Pi. Planned software includes a 3D virtual film set, multi-keyframe timeline, repeatable automated shots, artistic movement presets and subject tracking.
+The long-term vision is a low-cost modular slider, pan/tilt head and separately engineered jib, controlled by ESP32 firmware and a host computer such as a Raspberry Pi. Planned software includes a 3D virtual film set, multi-keyframe timeline, repeatable automated shots, expanded artistic movement presets and subject tracking.
 
 See the [architecture](docs/architecture.md), [roadmap](docs/roadmap.md), [hardware design](hardware/design.md) and [contribution guide](CONTRIBUTING.md).
 
@@ -67,6 +83,6 @@ CineMotion is an early simulation-first prototype. Physical motor control is dis
 
 ## License
 
-The project aims to be open source. License selection is pending; public visibility does not grant permission to reuse or redistribute the code.
+Licensed under the [Apache License 2.0](LICENSE). Third-party dependencies retain their own licenses.
 
 **Beautiful cinematography should not be limited by the cost of equipment.**
