@@ -1,0 +1,12 @@
+stage,component,quantity,selection_status
+slider,ESP32 development board,1,proposed
+slider,NEMA17 stepper,1,torque sizing pending
+slider,TMC2209 driver,1,current sizing pending
+slider,V-slot rail and carriage,1,load rating pending
+slider,GT2 belt and pulleys,1,load sizing pending
+slider,limit switches,2,selection pending
+slider,DC power supply and protection,1,electrical design pending
+slider,independent emergency stop system,1,safety design pending
+pan,bearing and reduction drive,1,design pending
+tilt,balanced bracket and holding mechanism,1,design pending
+jib,load-rated arm pivot brake and secured counterweights,1,engineering review required

@@ -1,0 +1,2 @@
+# Design requirements
+Measure camera mass and center of gravity before selecting motors. Calculate slide friction and acceleration loads, pan/tilt torque, jib static and dynamic moments and tipping margin. Choose rated bearings, supports and fasteners. Jib must have a fail-safe holding mechanism, secure counterweights and a separately reviewed support. Simulation ranges do not establish physical travel. No fabrication dimensions are approved.
