@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Landscape reveal",
+    "start": [
+      10,
+      0,
+      -15,
+      -15
+    ],
+    "end": [
+      70,
+      0,
+      0,
+      60
+    ],
+    "duration": 20
+  },
+  {
+    "name": "Automotive sweep",
+    "start": [
+      5,
+      -40,
+      -10,
+      -10
+    ],
+    "end": [
+      85,
+      40,
+      -20,
+      40
+    ],
+    "duration": 20
+  },
+  {
+    "name": "Parallax study",
+    "start": [
+      5,
+      30,
+      0,
+      10
+    ],
+    "end": [
+      85,
+      -30,
+      0,
+      10
+    ],
+    "duration": 15
+  },
+  {
+    "name": "Hero ascent",
+    "start": [
+      10,
+      0,
+      -25,
+      -15
+    ],
+    "end": [
+      65,
+      0,
+      15,
+      35
+    ],
+    "duration": 20
+  },
+  {
+    "name": "Farewell",
+    "start": [
+      85,
+      0,
+      0,
+      0
+    ],
+    "end": [
+      5,
+      0,
+      -30,
+      60
+    ],
+    "duration": 25
+  }
+]
