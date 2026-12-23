@@ -7,8 +7,8 @@ From the repository root run
     python3 -m unittest discover -s tests -p 'test_cmcp.py' -v
 
 Run without --demo for a binary stdin/stdout line service. No serial ports,
-GPIO, drivers or physical commissioning commands exist. Studio is not wired
-to this service. Never forward frames to a rig.
+GPIO, drivers or physical commissioning commands exist. Studio is connected
+through the in-process bridge described below. Never forward frames to a rig.
 
 ## Wire contract
 
@@ -73,3 +73,18 @@ requires reviewed wiring, independently verified stops, measured axis
 calibration, homing, payload and stopping-clearance validation, and a
 fail-safe brake for any jib. This model does not simulate braking, inertia,
 obstacles, driver feedback or independent safety circuitry.
+
+## Studio
+
+Run `python3 -m simulator.studio` from the repository root instead of the
+static server. Open http://127.0.0.1:8085/frontend/ and select a preset.
+Choose **Set Flowing + hold jib**, then **Run on controller**. This changes
+the movement and jib endpoint in the editor. Radial also works with a
+fixed jib. Other styles remain available through Play preview.
+
+Every run creates an isolated controller at the configured start pose.
+The same-origin /cmcp bridge converts whole cm to µm and degrees to
+millidegrees. The page polls at roughly 80 ms intervals. Keep it in the
+foreground since a 500 ms stall ends playback. Stop and simulated E-stop
+end the session. A new run creates a fresh scene without resuming a faulted
+one. Stop the server with Ctrl+C.
